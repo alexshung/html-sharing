@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A May 2027 Alaska Inside Passage trip plan: Seattle, three Alaska ports, Glacier Bay, and a Vancouver extension.">
+<meta name="color-scheme" content="light">
+<title>Alaska &amp; the Inside Passage · May 2027</title>
+<style>
+:root{color-scheme:light;--paper:#f6f7f3;--white:#fff;--ink:#132a2e;--muted:#475c5e;--line:#d7e1dc;--soft:#edf2ee;--forest:#225640;--forest-bg:#edf6ef;--teal:#235d68;--ice:#265e89;--ice-bg:#edf5fb;--amber:#803e14;--amber-bg:#fcf1e5;--amber-line:#e6c6a7;--light:#f3f7ed;--light-muted:#c5ddd7;--display:'Iowan Old Style',Palatino,'Palatino Linotype',Georgia,serif;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--gutter:clamp(16px,4.5vw,52px);--radius:17px;--nav:61px}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+button{font:inherit}a{color:var(--teal);text-underline-offset:.2em}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #28738b;outline-offset:3px}
+[hidden]{display:none!important}[id]{scroll-margin-top:calc(var(--nav) + 17px)}
+.wrap{width:min(100% - 2 * var(--gutter),1080px);margin-inline:auto}
+h1,h2,h3,h4,p,figure{margin:0}h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.04;letter-spacing:-.036em}
+h2{font-size:clamp(2rem,4.5vw,3.35rem)}h3{font-size:clamp(1.65rem,3.5vw,2.65rem)}
+.eyebrow,.meta,.date,.clock{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.eyebrow{font-size:.72rem;font-weight:750;text-transform:uppercase;letter-spacing:.11em}
+.meta,.date{font-size:.76rem;font-weight:680}.clock{font-size:.88rem;font-weight:750}
+.skip{position:fixed;z-index:10;top:8px;left:12px;transform:translateY(-160%);background:#fff;padding:12px;border-radius:6px}.skip:focus{transform:none}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--ink);color:var(--light);border-bottom:1px solid #315653}
+.hero::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#132a2e 4%,rgba(19,42,46,.88) 31%,rgba(19,42,46,.34) 64%,rgba(19,42,46,0) 100%);pointer-events:none}
+.hero-art{position:absolute;inset:0 0 0 auto;width:min(74%,1000px);height:100%;z-index:-2;opacity:.95}
+.hero-inner{padding-block:clamp(24px,4vw,48px) 25px}
+.mast{display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:1px solid #8baba16b;padding-bottom:17px;color:var(--light-muted)}
+.issue{font-family:var(--mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;text-align:right}
+.hero-copy{padding-block:clamp(31px,6vw,76px) clamp(31px,5vw,58px)}
+.hero h1{font-size:clamp(3rem,8.7vw,7rem);max-width:11.6ch;line-height:.91;text-wrap:balance;margin:.15em 0 .21em}
+.hero h1 span{display:block;font-style:italic;font-weight:500;color:#c3ded5;font-size:.72em;line-height:1.08}
+.hero .eyebrow{color:#c5dfd7}.hero-copy p{max-width:40ch;color:var(--light-muted);font-size:clamp(1rem,2vw,1.19rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:8px;padding:0 14px;border:1px solid #92b0a798;color:var(--light);font-size:.89rem;font-weight:700;cursor:pointer;background:#132a2ebf;text-decoration:none}
+.btn.primary{background:#d2e7dd;color:var(--ink);border-color:#d2e7dd}.hero :focus-visible{outline-color:#b9e6c9}
+.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#8baba169;border:1px solid #8baba169;border-radius:11px;overflow:hidden;margin:0}
+.hero-stats div{background:#173437;padding:13px 15px}.hero-stats dt{color:var(--light-muted);margin-bottom:3px}.hero-stats dd{margin:0;font-size:.95rem;font-weight:700;line-height:1.38}
+.jump{position:sticky;top:0;z-index:4;background:#f6f7f3f5;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.jump-inner{display:flex;gap:6px;align-items:center;white-space:nowrap;overflow-x:auto;min-height:var(--nav);scrollbar-width:thin;scrollbar-color:#b1c0b9 transparent;padding:7px 4px}
+.jump a{display:inline-flex;align-items:center;min-height:44px;padding:0 11px;border-radius:8px;text-decoration:none;color:var(--ink);font-size:.83rem;font-weight:700;flex:none}
+.jump a:hover,.jump a:focus-visible{background:#dfebe3}.jump a[aria-current]{background:var(--ink);color:var(--light)}.jump a:focus-visible{outline-offset:-3px}
+main{padding-block:clamp(24px,4vw,52px) 56px}.section{margin-top:clamp(40px,7vw,79px)}
+.section-head{display:grid;gap:8px;margin-bottom:20px}.section-head .eyebrow{color:var(--teal)}.section-head p{color:var(--muted);max-width:62ch}
+.note{background:var(--amber-bg);border:1px solid var(--amber-line);border-left:4px solid var(--amber);border-radius:11px;padding:14px 16px;color:#482c1e;margin-bottom:28px}
+.note strong{color:var(--amber)}.note a{color:#693616}
+.overview-grid{display:grid;grid-template-columns:minmax(250px,.79fr) minmax(0,1.21fr);gap:17px;align-items:stretch}
+.map,.overview-list,.tracker,.day,.info{border:1px solid var(--line);border-radius:var(--radius);background:var(--white)}
+.map{display:flex;flex-direction:column;background:#e5eeea;overflow:hidden}.map svg{display:block;width:100%;height:auto;flex:1}.map figcaption{padding:10px 15px;background:#edf4ef;border-top:1px solid #ccdcd2;color:var(--muted);font-size:.78rem}
+.overview-list{padding:7px 14px;margin:0;list-style:none;display:grid;align-content:stretch}
+.overview-list li+li{border-top:1px solid var(--line)}
+.overview-list a{display:grid;grid-template-columns:4.4rem minmax(0,1fr) auto auto;align-items:center;column-gap:10px;padding:9px 6px;min-height:48px;color:var(--ink);text-decoration:none;border-radius:5px}
+.overview-list a:is(:hover,:focus-visible){background:var(--soft)}.overview-list .date,.overview-list .clock{color:var(--muted)}.overview-list b{line-height:1.22}.chev{color:var(--teal);font-weight:700}.overview-list .clock{text-align:right;font-size:.73rem}
+.tracker{padding:17px;background:#fffdf9;border-color:var(--amber-line);border-left:4px solid var(--amber)}
+.tracker-grid,.info-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tracker-item{display:flex;flex-direction:column;align-items:flex-start;gap:5px;padding:12px 13px 4px;border:1px solid #ecdbcb;border-radius:10px;background:var(--white)}
+.tracker-item h3,.info h3{font-family:inherit;font-size:1.04rem;letter-spacing:-.017em;line-height:1.3;font-weight:760}
+.tracker-item p,.info p,.info li{font-size:.9rem;color:var(--muted)}.tracker-item p{margin-bottom:2px}.tracker-item a{margin-top:auto}
+.badge{display:inline-block;border:1px solid var(--amber-line);border-radius:5px;background:var(--amber-bg);color:var(--amber);font:750 .69rem/1.3 var(--mono);padding:4px 7px;letter-spacing:.02em}
+.day-list{display:grid;gap:17px}.day{--type:var(--teal);border-left:5px solid var(--type)}.day[data-type=sea]{--type:#84938b}.day[data-type=scenic]{--type:var(--ice)}.day[data-type=city]{--type:var(--forest)}
+.day-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;padding:19px clamp(14px,3vw,25px);border-radius:12px 15px 0 0;background:#f8faf7}
+.day[data-type=scenic] .day-head{background:var(--ice-bg)}.day[data-type=city] .day-head{background:var(--forest-bg)}
+.day-head .eyebrow{color:var(--type);margin-bottom:5px}.day[data-type=sea] .eyebrow{color:var(--muted)}
+.day-head p:not(.eyebrow){color:var(--muted);margin-top:6px}.timing{min-width:190px;background:var(--white);border:1px solid #cbdad3;border-radius:9px;padding:8px 11px}
+.timing b,.timing span{display:block}.timing span{color:var(--muted);font-size:.78rem;margin-top:3px;line-height:1.35}
+.day-body{border-top:1px solid var(--line);padding:14px clamp(14px,3vw,25px)}.day-body>p{max-width:73ch}
+.stops{margin:0;padding:0;list-style:none;display:grid;gap:0}.stop{display:grid;grid-template-columns:95px minmax(0,1fr);gap:13px;padding:10px 0}.stop+.stop{border-top:1px solid var(--line)}
+.stop-time{color:var(--teal);padding-top:3px}.stop h4{font-size:1rem;line-height:1.34}.stop .badge{margin-top:6px}.stop p{color:var(--muted);margin-top:4px;max-width:70ch}
+.action{display:inline-flex;align-items:center;min-height:44px;font-size:.88rem;font-weight:700}.action+.action{margin-left:14px}
+.day details{border-top:1px solid var(--line);padding:0 clamp(14px,3vw,25px);background:#f8faf7;border-radius:0 0 16px 11px}.day details p{padding-bottom:13px;color:var(--muted);font-size:.9rem;max-width:73ch}
+summary{min-height:44px;align-content:center;cursor:pointer;font-weight:720;color:var(--teal);font-size:.9rem}
+.info-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.info{padding:15px}.info h3{margin-bottom:6px}.info ul{margin:.25rem 0 0;padding-left:1.25rem}.info li+li{margin-top:.35rem}
+.sources{margin-top:17px;border-top:1px solid var(--line);padding-top:4px}.sources ul{margin:0 0 8px;padding-left:20px;display:grid;grid-template-columns:1fr 1fr;column-gap:18px}.sources .action{min-height:44px}
+footer{border-top:1px solid var(--line);color:var(--muted);padding-block:16px 24px;font-size:.85rem}footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px}
+@media(min-width:1120px){.jump-inner{gap:2px}.jump a{padding-inline:8px;font-size:.77rem}}
+@media(max-width:860px){.overview-list a{grid-template-columns:3.5rem minmax(0,1fr) auto}.overview-list .chev{display:none}.overview-list .clock{font-size:.68rem}.hero-art{width:93%}}
+@media(max-width:690px){.hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.overview-grid{grid-template-columns:1fr}.map{grid-row:2}.map svg{max-height:330px}.tracker-grid{grid-template-columns:1fr}.tracker-item{padding-bottom:3px}.hero::after{background:linear-gradient(90deg,#132a2ef2,#132a2e70)}.hero-art{width:100%}}
+@media(max-width:480px){.mast{padding-bottom:12px}.hero-inner{padding-bottom:17px}.hero-stats div{padding:9px 10px}.hero h1{font-size:clamp(2.7rem,10.4vw,4rem)}.hero .eyebrow,.issue{font-size:.65rem}.day-head{grid-template-columns:1fr;gap:10px}.timing{min-width:0;width:fit-content;max-width:100%}.stop{grid-template-columns:1fr;gap:3px}.info-grid,.sources ul{grid-template-columns:1fr}.overview-list{padding-inline:7px}.overview-list a{column-gap:5px}.overview-list b{font-size:.9rem}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media print{
+@page{size:letter;margin:13mm}
+:root{--gutter:0px;--paper:#fff;--white:#fff;--muted:#222;--ink:#111;--line:#bbb;--teal:#111;--ice:#111;--forest:#111}
+body{font-size:9.5pt;line-height:1.35}.wrap{width:100%;max-width:none}.jump,.hero-actions,.hero-art,.skip,.map,.chev,footer .action,.stop .action,.tracker-item .action{display:none!important}.hero,.hero::after{background:none;color:#111}.hero{border-bottom:1pt solid #222}.hero-inner,main{padding-block:6pt 10pt}.mast{border-color:#bbb;padding-bottom:3pt}.mast,.hero .eyebrow,.hero h1 span,.hero p,.hero-stats dt{color:#222}.hero-copy{padding-block:8pt}.hero h1{font-size:32pt;margin:0 0 5pt;max-width:none}.hero h1 span{display:inline;font-size:.82em}.hero p{max-width:none;font-size:10pt}.hero-stats{grid-template-columns:repeat(4,1fr);background:none;border-color:#bbb}.hero-stats div{background:none;padding:4pt 6pt}.hero-stats dd{font-size:9pt}.section{margin-top:14pt}.section-head{margin-bottom:6pt;gap:3pt}h2{font-size:20pt}h3{font-size:15pt}.note{margin-bottom:9pt;padding:6pt;background:none}.overview-grid{display:block}.overview-list a{min-height:0;padding:3pt 5pt;grid-template-columns:60pt 1fr auto}.tracker{padding:6pt;background:none}.tracker-grid{grid-template-columns:repeat(3,1fr);gap:5pt}.tracker-item,.info{padding:5pt}.day-list{display:block}.day{margin-top:7pt}.day,.tracker,.overview-list,.info,.stop{break-inside:avoid}.day-head,.day-body,.day details{background:none!important;padding:5pt 8pt}.day-head{grid-template-columns:minmax(0,1fr) auto;gap:5pt}.day-head p:not(.eyebrow){margin-top:2pt}.timing{min-width:128pt;padding:3pt 5pt}.stop{padding:4pt 0;grid-template-columns:65pt 1fr;gap:6pt}.badge{background:none;border:1pt dashed #555;color:#222;padding:2pt 4pt}.stop p,.stop .badge{margin-top:2pt}.day details p{padding-bottom:3pt}.info-grid,.sources ul{grid-template-columns:1fr 1fr}.sources .action{min-height:0}summary{min-height:0;margin-bottom:2pt}.sources,.day details{font-size:8.5pt}.eyebrow{font-size:7.5pt}footer{padding-block:6pt}h2,h3,summary{break-after:avoid}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#overview">Skip to itinerary</a>
+<header class="hero">
+  <svg class="hero-art" viewBox="0 0 880 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#19373e"/><stop offset="1" stop-color="#5a8082"/></linearGradient>
+      <linearGradient id="water" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#668d8c"/><stop offset="1" stop-color="#17373d"/></linearGradient>
+      <pattern id="grain" width="5" height="7" patternUnits="userSpaceOnUse"><path d="M0 1h1m3 3h1m-2 2h1" stroke="#d7ece2" stroke-width=".6" opacity=".26"/></pattern>
+      <pattern id="waves" width="80" height="24" patternUnits="userSpaceOnUse"><path d="M3 6h31m10 7h32M9 21h12m28-1h14" stroke="#d8f2e5" opacity=".18" stroke-width="1"/></pattern>
+    </defs>
+    <path fill="url(#sky)" d="M0 0h880v480H0z"/><circle cx="693" cy="124" r="41" fill="#d9e5c9" opacity=".92"/>
+    <g fill="none" stroke="#dbf0e7" opacity=".23" stroke-width=".75"><path d="M205 135c135 11 195-22 279-35s184 24 382 12M225 119c158 14 184-26 264-36s174 21 361 9M309 85c91-2 128-24 192-24s149 16 295 13M422 54c106-25 190 3 300-2M280 151c118 9 145-20 229-32s157 21 366 14"/></g>
+    <path fill="#87a8a5" d="m0 287 126-86 53 12 74-69 43 34 58-44 42 36 84-75 78 94 30-18 21 21 54-54 75 74 39-40 41 26 62-44v176H0z"/>
+    <path fill="#cfddd2" d="m396 170 84-75 78 94-30-23-13 6-22-26-14 8-10-15-32 10zM229 166l24-22 43 34-29-11-10 9-7-12zM633 167l30-29 54 53-40-23-12 4-9-10z"/>
+    <path fill="#548084" d="m0 309 148-79 29 29 57-44 35 23 66-33 41 40 36-20 39 39 49-29 50 40 53-42 26 15 58-46 57 41 53-33 25 13 58-43v181H0z"/>
+    <path fill="#2e5356" d="m0 300 128-72 77 56 63 14 55 44 62 10H0zm880-79-64 39-55-2-52 37-53 5-37 32-63 19h324z"/>
+    <path fill="url(#water)" d="M0 349q238-25 404-13t476-12v156H0z"/><path fill="url(#waves)" d="M0 349q238-25 404-13t476-12v156H0z"/>
+    <path fill="#a5c7c3" d="m447 332 28-34 21 8 33-19 44 46-11 12-91-2z"/><path fill="#d0e3da" d="m474 331 19-15 14 3 21-20 16 26 13 6-42-1-11 7z"/>
+    <path fill="#142f34" d="M0 353q148 44 271 57t180 70H0zm880-5q-42 12-93 26t-72 53q-31 18-55 53h220z"/>
+    <path fill="#11292f" d="m0 393 62-19 43 31 27-2 71 40 92 37H0zm880-19-27 20-22-6-43 46-25-3-40 49h157z"/>
+    <path fill="url(#grain)" d="M0 0h880v480H0z"/>
+    <g transform="translate(805 61)" stroke="#d3e6d9" fill="none" opacity=".75"><circle r="19"/><path d="M0-25v50m-25-25h50M0-16l-5 18 5-4 5 4z" fill="#d3e6d9"/></g>
+  </svg>
+  <div class="wrap hero-inner">
+    <div class="mast"><span class="eyebrow">Pacific field journal</span><span class="issue">May 2027 · Cruise confirmed</span></div>
+    <div class="hero-copy">
+      <div class="eyebrow">Seattle departure · Vancouver add-on</div>
+      <h1>Alaska <span>&amp; the Inside Passage</span></h1>
+      <p>Three Alaska ports, one day in Glacier Bay, and a full day to explore Vancouver after the cruise.</p>
+      <div class="hero-actions"><a class="btn primary" href="#overview">See the itinerary ↓</a><button class="btn" type="button" id="print-trip" hidden>Print / Save PDF</button></div>
+    </div>
+    <dl class="hero-stats">
+      <div><dt class="eyebrow">Trip dates</dt><dd>May 15–23, 2027</dd></div>
+      <div><dt class="eyebrow">Booked ship</dt><dd>Royal Princess</dd></div>
+      <div><dt class="eyebrow">Cruise</dt><dd>7 nights · Seattle round trip</dd></div>
+      <div><dt class="eyebrow">After the cruise</dt><dd>Vancouver by land</dd></div>
+    </dl>
+  </div>
+</header>
+<nav class="jump" aria-label="Jump to an itinerary section"><div class="wrap jump-inner">
+  <a href="#overview">Overview</a><a href="#princess-app">Princess app</a><a href="#carryovers">Excursions</a><a href="#day-1">15 · Seattle</a><a href="#day-2">16 · At sea</a><a href="#day-3">17 · Juneau</a><a href="#day-4">18 · Skagway</a><a href="#day-5">19 · Glacier Bay</a><a href="#day-6">20 · Ketchikan</a><a href="#day-7">21 · Victoria</a><a href="#day-8">22 · Seattle → Vancouver</a><a href="#day-9">23 · Vancouver</a><a href="#logistics">Logistics</a>
+</div></nav>
+<main class="wrap">
+  <section id="overview" aria-labelledby="overview-title">
+    <aside class="note"><strong>Cruise booked: Seattle round trip.</strong> The Costco Travel reservation confirms Royal Princess for May 15–22, with an evening call in <strong>Victoria</strong> and disembarkation in <strong>Seattle</strong>. The May 22 land transfer and May 23 Vancouver day are separate plans and not part of the cruise booking. <a href="#sources">Schedule sources</a></aside>
+    <header class="section-head"><span class="eyebrow">01 / The route</span><h2 id="overview-title">At a glance</h2><p>Ship times match the reservation and are shown in local time. Ports and times can change; check with Princess and follow the ship’s all-aboard notices.</p></header>
+    <div class="overview-grid">
+      <figure class="map">
+        <svg viewBox="0 0 395 403" role="img" aria-labelledby="map-title map-desc">
+          <title id="map-title">Inside Passage route sketch</title><desc id="map-desc">The ship sails from Seattle to Juneau, Skagway, Glacier Bay, Ketchikan and Victoria, then returns to Seattle. A dashed line represents onward travel by land from Seattle to Vancouver.</desc>
+          <defs><pattern id="chart-grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0v32" fill="none" stroke="#b7d0c7" stroke-width=".65"/></pattern></defs>
+          <path fill="#dceceb" d="M0 0h395v403H0z"/><path fill="url(#chart-grid)" d="M0 0h395v403H0z"/>
+          <path fill="#c4d7c9" stroke="#9cb9af" d="M126 0h269v403h-93l1-32-23-18 7-31-28-27 2-23-28-18 5-27-35-20 7-22-26-10 2-22-34-24 8-29-43-14 2-28-18-9 12-28z"/>
+          <path fill="#c4d7c9" stroke="#9cb9af" d="m202 247 23 12 22 32 28 25-7 16-22-9-24-31-19-12-10-19zm-56-68 17 13 17 9 7 26-14 9-20-23-2-14zm-20-52 16 8 4 23-12 15-17-21zm-43-28 16-3 9 28-15 16-15-13z"/>
+          <path d="M307 359C225 353 160 325 131 271S125 151 181 112L211 47Q195 48 132 78C93 111 115 187 169 210S178 294 255 333L307 359" fill="none" stroke="#235d68" stroke-width="2.8"/>
+          <path d="M307 359Q322 335 284 304" fill="none" stroke="#803e14" stroke-width="2.8" stroke-dasharray="5 5"/>
+          <path d="m139 289-8-4 1 9m25-163 7-5-8-2m-42 38 3 10 4-8m101 132 8 5-8 2" fill="none" stroke="#235d68" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          <g fill="#235d68" stroke="#f5faf5" stroke-width="1.9"><circle cx="181" cy="112" r="5"/><circle cx="211" cy="47" r="5"/><circle cx="132" cy="78" r="5"/><circle cx="169" cy="210" r="5"/><circle cx="255" cy="333" r="5"/><circle cx="307" cy="359" r="5"/></g>
+          <path d="m284 297 7 7-7 7-7-7z" fill="#803e14" stroke="#fff" stroke-width="1.4"/>
+          <g font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#132a2e"><text x="221" y="43">Skagway</text><text x="52" y="71">Glacier Bay</text><text x="193" y="117">Juneau</text><text x="178" y="203">Ketchikan</text><text x="295" y="300">Vancouver</text><text x="199" y="339">Victoria</text><text x="318" y="364">Seattle</text></g>
+          <g transform="translate(21 375)" font-family="system-ui,sans-serif" font-size="11" fill="#344f4b"><path d="M0 0h21" stroke="#235d68" stroke-width="2"/><text x="27" y="4">Cruise</text><path d="M85 0h21" stroke="#803e14" stroke-width="2" stroke-dasharray="4 4"/><text x="112" y="4">Separate land transfer</text></g>
+        </svg>
+        <figcaption>Route sketch · Not to scale. Vancouver is not a ship stop.</figcaption>
+      </figure>
+      <ol class="overview-list" aria-label="Daily schedule">
+        <li><a href="#day-1"><time class="date" datetime="2027-05-15">May 15</time><b>Seattle · Embark</b><span class="clock">3:00 PM sail</span><span class="chev" aria-hidden="true">↘</span></a></li>
+        <li><a href="#day-2"><time class="date" datetime="2027-05-16">May 16</time><b>At sea</b><span class="clock">Onboard</span><span class="chev" aria-hidden="true">↘</span></a></li>
+        <li><a href="#day-3"><time class="date" datetime="2027-05-17">May 17</time><b>Juneau</b><span class="clock">1:00–9:15 PM</span><span class="chev" aria-hidden="true">↘</span></a></li>
+        <li><a href="#day-4"><time class="date" datetime="2027-05-18">May 18</time><b>Skagway</b><span class="clock">6:00 AM–8:30 PM</span><span class="chev" aria-hidden="true">↘</span></a></li>
+        <li><a href="#day-5"><time class="date" datetime="2027-05-19">May 19</time><b>Glacier Bay</b><span class="clock">6:00 AM–2:30 PM</span><span class="chev" aria-hidden="true">↘</span></a></li>
+        <li><a href="#day-6"><time class="date" datetime="2027-05-20">May 20</time><b>Ketchikan</b><span class="clock">7:00 AM–1:15 PM</span><span class="chev" aria-hidden="true">↘</span></a></li>
+        <li><a href="#day-7"><time class="date" datetime="2027-05-21">May 21</time><b>Victoria</b><span class="clock">9:00–11:59 PM</span><span class="chev" aria-hidden="true">↘</span></a></li>
+        <li><a href="#day-8"><time class="date" datetime="2027-05-22">May 22</time><b>Seattle → Vancouver</b><span class="clock">7:00 AM dock</span><span class="chev" aria-hidden="true">↘</span></a></li>
+        <li><a href="#day-9"><time class="date" datetime="2027-05-23">May 23</time><b>Vancouver · Full day</b><span class="clock">Land extension</span><span class="chev" aria-hidden="true">↘</span></a></li>
+      </ol>
+    </div>
+  </section>
+  <section class="section" id="princess-app" aria-labelledby="princess-app-title">
+    <header class="section-head"><span class="eyebrow">Before you sail</span><h2 id="princess-app-title">Princess app &amp; check-in</h2><p>Each traveler can look up the same reservation on their own phone. You don’t need to share a My Princess password.</p></header>
+    <div class="info-grid">
+      <article class="info">
+        <h3>1. Download the app</h3><p>Install the free <strong>Princess Cruises</strong> app on each traveler’s phone.</p>
+        <a class="action" target="_blank" rel="noopener" href="https://apps.apple.com/us/app/princess-cruises/id6469049279">iPhone · App Store ↗</a>
+        <a class="action" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.carnival.gxi.princesscruises&amp;hl=en&amp;gl=us">Android · Google Play ↗</a>
+      </article>
+      <article class="info">
+        <h3>2. Look up the booking</h3><p>Open the app and choose <strong>Sign in with Booking Number</strong>. Use the six-character <strong>Princess Cruises confirmation number</strong>, not the Costco Travel number. Each traveler uses the same Princess code and enters their own first name, last name and date of birth as recorded on the reservation. Check that it shows <strong>Royal Princess · May 15, 2027</strong>.</p>
+      </article>
+      <article class="info">
+        <h3>3. See it under each My Princess account</h3><p>Each traveler can sign in with their own account and look under upcoming cruises. If the sailing doesn’t appear, ask Costco Travel (the booking agent) or Princess to verify that the correct <strong>Captain’s Circle / Princess guest number</strong> is attached to each traveler on the booking. Use the existing account and guest number rather than creating a duplicate. Booking-number sign-in lets you access the trip while the account match is sorted out.</p>
+        <a class="action" target="_blank" rel="noopener" href="https://book.princess.com/captaincircle/membershipFAQ.page">Captain’s Circle FAQ ↗</a>
+      </article>
+      <article class="info">
+        <h3>4. Complete OceanReady check-in</h3><p>Open the app’s <strong>Travel Checklist</strong> and complete the required items for each traveler. If the app doesn’t work on your device, use the web-version link on Princess’s OceanReady page. To view booking details on the website, go to <strong>Manage Booking → Booking Details</strong> on Princess.com and use the same booking lookup details.</p>
+        <a class="action" target="_blank" rel="noopener" href="https://www.princess.com/plan/oceanready">Princess OceanReady guide ↗</a>
+      </article>
+    </div>
+  </section>
+  <section class="section" id="carryovers" aria-labelledby="carryovers-title">
+    <header class="section-head"><span class="eyebrow">02 / From the original plan</span><h2 id="carryovers-title">Three excursions to rebook</h2><p>Same ideas, new port windows. None is confirmed for this sailing; the July times and meeting points do not carry forward.</p></header>
+    <div class="tracker"><div class="tracker-grid">
+      <div class="tracker-item"><span class="eyebrow">May 17 · Juneau</span><h3>Mendenhall Glacier Explorer</h3><span class="badge">◷ Not rebooked</span><p>Look for an afternoon departure after the ship docks at 1:00 PM.</p><a class="action" href="#day-3">Juneau plan ↓</a></div>
+      <div class="tracker-item"><span class="eyebrow">May 18 · Skagway</span><h3>White Pass Scenic Railway</h3><span class="badge">◷ Not rebooked</span><p>A morning summit round trip leaves time for Broadway and the gardens.</p><a class="action" href="#day-4">Skagway plan ↓</a></div>
+      <div class="tracker-item"><span class="eyebrow">May 20 · Ketchikan</span><h3>Great Alaskan Lumberjack Show</h3><span class="badge">◷ Not rebooked</span><p>Choose an early downtown show. The old noon slot is too close to sailing.</p><a class="action" href="#day-6">Ketchikan plan ↓</a></div>
+    </div></div>
+  </section>
+  <section class="section" aria-labelledby="days-title">
+    <header class="section-head"><span class="eyebrow">03 / Daily plans</span><h2 id="days-title">Day by day</h2><p>Suggested activities are ordered for the published port windows. Before going ashore, check the actual berth, meetup point and published all-aboard time.</p></header>
+    <div class="day-list">
+      <article class="day" id="day-1" aria-labelledby="day1-title">
+        <header class="day-head"><div><p class="eyebrow">Day 01 · Sat, May 15 · Embark</p><h3 id="day1-title">Seattle</h3><p>Board at Smith Cove, then head out into Puget Sound.</p></div><div class="timing"><b class="clock">3:00 PM departure</b><span>Check in at your assigned time · PDT</span></div></header>
+        <div class="day-body"><p><strong>Smith Cove Cruise Terminal, Pier 91</strong> is listed for Royal Princess on the Port of Seattle’s preliminary schedule. Confirm it on the cruise documents. Keep travel documents, medicine and a warm layer in your carry-on.</p><a class="action" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Smith+Cove+Cruise+Terminal+Pier+91+Seattle">Map: Pier 91 ↗</a></div>
+      </article>
+      <article class="day" data-type="sea" id="day-2" aria-labelledby="day2-title">
+        <header class="day-head"><div><p class="eyebrow">Day 02 · Sun, May 16 · Sea day</p><h3 id="day2-title">A day at sea</h3><p>A slow morning and time to get your bearings.</p></div><div class="timing"><b class="clock">Onboard all day</b><span>Check the ship’s clock before Juneau</span></div></header>
+        <div class="day-body"><p>Find a sheltered viewing spot, check the daily program for Alaska talks, and screenshot your port plans and excursion instructions while you have a connection.</p></div>
+      </article>
+      <article class="day" id="day-3" aria-labelledby="day3-title">
+        <header class="day-head"><div><p class="eyebrow">Day 03 · Mon, May 17 · Alaska port</p><h3 id="day3-title">Juneau</h3><p>Mendenhall first, then a flexible waterfront walk.</p></div><div class="timing"><b class="clock">1:00–9:15 PM</b><span>AKDT · Verify all-aboard onboard</span></div></header>
+        <div class="day-body"><ol class="stops">
+          <li class="stop"><span class="meta stop-time">Afternoon</span><div><h4>Mendenhall Glacier Explorer</h4><span class="badge">◷ Carryover · Not rebooked</span><p>Look for an afternoon tour or shuttle with a confirmed return. Start with the glacier overlook; add Nugget Falls only if the trail is open and you have enough time. Verify the pickup rather than assuming the old tramway meetup.</p><a class="action" target="_blank" rel="noopener" href="https://www.fs.usda.gov/r10/tongass/recreation/mendenhall-glacier-interpretive-visitor-center">Forest Service conditions ↗</a></div></li>
+          <li class="stop"><span class="meta stop-time">After the tour</span><div><h4>The Whale Project</h4><p>Walk the waterfront to the Tahku humpback sculpture at Mayor Bill Overstreet Park if there’s time after Mendenhall.</p><a class="action" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Mayor+Bill+Overstreet+Park+Tahku+Juneau">Map: whale sculpture ↗</a></div></li>
+          <li class="stop"><span class="meta stop-time">Only if open</span><div><h4>Alaska State Museum</h4><p>The currently posted hours are Tuesday–Saturday. Keep it as a rainy-day idea only if the museum publishes Monday hours for that date; otherwise, spend the time on the waterfront or downtown.</p><a class="action" target="_blank" rel="noopener" href="https://lam.alaska.gov/asm-info">Museum hours ↗</a></div></li>
+        </ol></div>
+      </article>
+      <article class="day" id="day-4" aria-labelledby="day4-title">
+        <header class="day-head"><div><p class="eyebrow">Day 04 · Tue, May 18 · Alaska port</p><h3 id="day4-title">Skagway</h3><p>Narrow-gauge railway, Gold Rush history and a garden detour.</p></div><div class="timing"><b class="clock">6:00 AM–8:30 PM</b><span>AKDT · Verify all-aboard onboard</span></div></header>
+        <div class="day-body"><ol class="stops">
+          <li class="stop"><span class="meta stop-time">Morning</span><div><h4>White Pass Scenic Railway</h4><span class="badge">◷ Carryover · Not rebooked</span><p>Look for the summit round trip. Verify the duration, accessibility and whether boarding is at the dock or downtown depot before choosing a slot.</p><a class="action" target="_blank" rel="noopener" href="https://wpyr.com/">White Pass &amp; Yukon Route ↗</a></div></li>
+          <li class="stop"><span class="meta stop-time">Midday</span><div><h4>Gold Rush history on Broadway</h4><p>Visit the <strong>Klondike Gold Rush National Historical Park</strong> visitor center and the <strong>Mascot Saloon</strong> exhibit if open. Pick up lunch and take a breather at <strong>Mollie Walsh Park</strong>.</p><a class="action" target="_blank" rel="noopener" href="https://www.nps.gov/klgo/planyourvisit/index.htm">NPS visitor information ↗</a></div></li>
+          <li class="stop"><span class="meta stop-time">Afternoon</span><div><h4>Jewell Gardens</h4><p>Take a short ride out of downtown for the gardens and glass studio if seasonal hours and return transport line up.</p><a class="action" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Jewell+Gardens+Skagway+Alaska">Map: Jewell Gardens ↗</a></div></li>
+        </ol></div>
+        <details><summary>Shorter day or rain</summary><p>Keep the railway and one indoor Broadway stop. Jewell Gardens is the easiest to drop if the weather or train timing squeezes the afternoon.</p></details>
+      </article>
+      <article class="day" data-type="scenic" id="day-5" aria-labelledby="day5-title">
+        <header class="day-head"><div><p class="eyebrow">Day 05 · Wed, May 19 · Scenic cruising</p><h3 id="day5-title">Glacier Bay National Park</h3><p>The one scenic glacier day, viewed from the ship.</p></div><div class="timing"><b class="clock">6:00 AM–2:30 PM</b><span>Scenic window · AKDT · No shore stop</span></div></header>
+        <div class="day-body"><p>Start with coffee and layers on a deck with both sides accessible, then warm up in a lounge between viewing windows. Bring binoculars for wildlife and check the program for park ranger commentary. Ice, weather and park operations determine the exact route.</p><a class="action" target="_blank" rel="noopener" href="https://www.nps.gov/glba/planyourvisit/cruise.htm">NPS cruise visitor guide ↗</a></div>
+      </article>
+      <article class="day" id="day-6" aria-labelledby="day6-title">
+        <header class="day-head"><div><p class="eyebrow">Day 06 · Thu, May 20 · Alaska port</p><h3 id="day6-title">Ketchikan</h3><p>A short morning ashore: early show, Creek Street and one totem stop.</p></div><div class="timing"><b class="clock">7:00 AM–1:15 PM</b><span>AKDT · Verify all-aboard onboard</span></div></header>
+        <div class="day-body"><ol class="stops">
+          <li class="stop"><span class="meta stop-time">Morning</span><div><h4>Great Alaskan Lumberjack Show</h4><span class="badge">◷ Carryover · Not rebooked</span><p>Look for an early performance at the downtown venue (420 Spruce Mill Way), not the Ward Cove show. The original noon show ended at 1:15 PM, now the ship’s scheduled departure. Skip it if no earlier time fits.</p><a class="action" target="_blank" rel="noopener" href="https://alaskanlumberjackshow.com/">Show operator ↗</a></div></li>
+          <li class="stop"><span class="meta stop-time">Between stops</span><div><h4>Creek Street</h4><p>Walk the historic boardwalk and spot Dolly’s House. Come for the boardwalk, not a salmon run in mid-May.</p><a class="action" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Creek+Street+Ketchikan+Alaska">Map: Creek Street ↗</a></div></li>
+          <li class="stop"><span class="meta stop-time">If time allows</span><div><h4>Totems: pick one stop</h4><p>See the Chief Johnson Totem Pole near Creek Street, or the Totem Heritage Center if its hours fit. Keep <strong>Saxman Totem Park</strong> as a short ride only with a reliable return, and <strong>Totem Bight State Historical Park</strong> for a longer visit or a tour with a buffered return. Don’t try to fit both outlying parks.</p></div></li>
+        </ol></div>
+      </article>
+      <article class="day" id="day-7" aria-labelledby="day7-title">
+        <header class="day-head"><div><p class="eyebrow">Day 07 · Fri, May 21 · Evening port</p><h3 id="day7-title">Victoria</h3><p>A late, optional outing; this is not the Vancouver visit.</p></div><div class="timing"><b class="clock">9:00–11:59 PM</b><span>PDT · Verify all-aboard onboard</span></div></header>
+        <div class="day-body"><p>If everyone still has energy, take a short ride to the Inner Harbour for the lit waterfront and Parliament Buildings exterior. Confirm a ride back before leaving the terminal. Staying onboard is a good choice with the early Seattle return.</p><a class="action" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Victoria+Inner+Harbour+British+Columbia">Map: Inner Harbour ↗</a></div>
+      </article>
+      <article class="day" data-type="city" id="day-8" aria-labelledby="day8-title">
+        <header class="day-head"><div><p class="eyebrow">Day 08 · Sat, May 22 · Disembark + transfer</p><h3 id="day8-title">Seattle → Vancouver</h3><p>Leave the ship in Seattle. Cross into Canada separately.</p></div><div class="timing"><b class="clock">7:00 AM Seattle arrival</b><span>PDT · Train or bus not booked</span></div></header>
+        <div class="day-body"><ol class="stops">
+          <li class="stop"><span class="meta stop-time">Morning</span><div><h4>Leave the ship at Pier 91</h4><p>Allow time for disembarkation, bags and the ride into downtown Seattle. Don’t book a tight morning connection around the ship’s arrival time.</p></div></li>
+          <li class="stop"><span class="meta stop-time">Later transfer</span><div><h4>Train or bus to Vancouver</h4><p>Check Amtrak Cascades from King Street Station to Pacific Central, or choose a later cross-border coach with more slack. Verify the 2027 timetable and required border documents for each traveler before booking.</p><a class="action" target="_blank" rel="noopener" href="https://amtrakcascades.com/train-status-and-schedules/">Amtrak Cascades schedule ↗</a></div></li>
+          <li class="stop"><span class="meta stop-time">Evening</span><div><h4>Check in and have dinner</h4><p>Keep the first evening flexible. If the transfer gets in early enough, take a short walk around Coal Harbour or Canada Place.</p></div></li>
+        </ol></div>
+      </article>
+      <article class="day" data-type="city" id="day-9" aria-labelledby="day9-title">
+        <header class="day-head"><div><p class="eyebrow">Day 09 · Sun, May 23 · Vancouver add-on</p><h3 id="day9-title">A full day in Vancouver</h3><p>Seawall in the morning, market lunch, waterfront at your own pace.</p></div><div class="timing"><b class="clock">Full day on land</b><span>PDT · Suggested, not booked</span></div></header>
+        <div class="day-body"><ol class="stops">
+          <li class="stop"><span class="meta stop-time">Morning</span><div><h4>Stanley Park &amp; the Seawall</h4><p>Start near Coal Harbour and walk toward Brockton Point. Turn back when you’ve had enough; no need to commit to the whole loop. Check the city’s current path advisories.</p><a class="action" target="_blank" rel="noopener" href="https://vancouver.ca/parks-recreation-culture/seawall.aspx">City Seawall guide ↗</a></div></li>
+          <li class="stop"><span class="meta stop-time">Lunch</span><div><h4>Granville Island Public Market</h4><p>Eat at the market and browse the artisan shops. In fair weather, take a short False Creek ferry ride; in rain, linger at the market instead.</p><a class="action" target="_blank" rel="noopener" href="https://granvilleisland.com/">Granville Island visitor info ↗</a></div></li>
+          <li class="stop"><span class="meta stop-time">Afternoon</span><div><h4>Waterfront or an indoor stop</h4><p>Pick Gastown and Canada Place if it’s dry, or the Vancouver Aquarium if you’d rather stay in Stanley Park. For a genuinely full day, avoid building the plan around a May 23 departure.</p></div></li>
+        </ol></div>
+      </article>
+    </div>
+  </section>
+  <section class="section" id="logistics" aria-labelledby="logistics-title">
+    <header class="section-head"><span class="eyebrow">04 / Before you go</span><h2 id="logistics-title">Logistics &amp; sources</h2></header>
+    <div class="info-grid">
+      <article class="info"><h3>Still to arrange</h3><ul><li>Check the final terminal, port times and all-aboard instructions with Princess before departure.</li><li>Rebook the three excursions against the new port windows.</li><li>Confirm the border transfer and Vancouver lodging before locking in onward travel.</li></ul></article>
+      <article class="info"><h3>Ship time, layers &amp; offline access</h3><ul><li>Alaska ports are one hour behind Seattle, Victoria and Vancouver in May. Follow the ship’s clock and all-aboard notices.</li><li>Pack a hooded rain shell, warm midlayer, gloves and shoes with grip; bring binoculars for Glacier Bay.</li><li>Save this HTML or print to PDF before sailing. Map and operator links need a connection.</li></ul></article>
+    </div>
+    <details class="sources" id="sources" open><summary>Schedule &amp; reference links</summary><ul>
+      <li><a class="action" target="_blank" rel="noopener" href="https://sailings.directlinecruises.com/cruise/royal-princess/2027-05-15/7-night-alaska/">Royal Princess · May 15 sailing ↗</a></li>
+      <li><a class="action" target="_blank" rel="noopener" href="https://fusioncruises.co.uk/pdf/print_pdf.php?id=339144&amp;ft=f">Second itinerary · includes Glacier Bay hours ↗</a></li>
+      <li><a class="action" target="_blank" rel="noopener" href="https://www.portseattle.org/sites/default/files/2026-10/2027%20Preliminary%20Cruise%20Schedule%2010.2.26.pdf">Port of Seattle · preliminary 2027 schedule ↗</a></li>
+      <li><a class="action" target="_blank" rel="noopener" href="https://amtrakcascades.com/train-status-and-schedules/">Amtrak Cascades · train schedule ↗</a></li>
+    </ul></details>
+  </section>
+</main>
+<footer><div class="wrap"><span>Reservation schedule checked December 24, 2026 · Shore plans subject to change</span><a class="action" href="#top">Back to top ↑</a></div></footer>
+<script>
+(() => {
+  const print = document.getElementById('print-trip');
+  print.hidden = false;
+  print.addEventListener('click', () => window.print());
+  let closedNotes = [];
+  window.addEventListener('beforeprint', () => {
+    closedNotes = [...document.querySelectorAll('details:not([open])')];
+    for (const note of closedNotes) note.open = true;
+  });
+  window.addEventListener('afterprint', () => {
+    for (const note of closedNotes) note.open = false;
+    closedNotes = [];
+  });
+  const rail = document.querySelector('.jump-inner');
+  const links = [...rail.querySelectorAll('a')];
+  const stops = links.map(link => document.getElementById(link.hash.slice(1)));
+  let current = -1, queued = false;
+  function markVisible() {
+    queued = false;
+    let next = -1;
+    const readingLine = Math.min(window.innerHeight * .35, 218);
+    for (let i = 0; i < stops.length; i++) {
+      if (stops[i].getBoundingClientRect().top <= readingLine) next = i;
+    }
+    if (next === current) return;
+    if (current >= 0) links[current].removeAttribute('aria-current');
+    current = next;
+    if (current < 0) {
+      if (window.scrollY === 0 && !rail.contains(document.activeElement)) rail.scrollTo({left: 0, behavior: 'instant'});
+      return;
+    }
+    const active = links[current];
+    active.setAttribute('aria-current', 'location');
+    if (rail.contains(document.activeElement)) return;
+    const bounds = rail.getBoundingClientRect(), pill = active.getBoundingClientRect();
+    if (pill.left < bounds.left || pill.right > bounds.right) {
+      rail.scrollTo({left: rail.scrollLeft + pill.left - bounds.left - (bounds.width - pill.width) / 2, behavior: 'instant'});
+    }
+  }
+  function schedule() {
+    if (!queued) { queued = true; requestAnimationFrame(markVisible); }
+  }
+  for (const event of ['scroll', 'resize', 'hashchange', 'pageshow']) window.addEventListener(event, schedule, {passive:true});
+  schedule();
+})();
+</script>
+</body>
+</html>
